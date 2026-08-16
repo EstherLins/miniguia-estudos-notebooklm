@@ -1,5 +1,5 @@
 # Ciência de Dados — Caderno Temático (NotebookLM)
-[https://notebook.google.com/notebook/f3908249-fb9d-4f9e-8f56-c9f3ec95650e]
+[Acesse o notebook](https://notebook.google.com/notebook/f3908249-fb9d-4f9e-8f56-c9f3ec95650e)
 
 ## 🎯 Contexto e Objetivos
 
